@@ -5,6 +5,5 @@
 
 
 ### Contact:
-[![Website](https://img.shields.io/badge/Website-maksimtrs.github.io-0F172A?style=for-the-badge)](https://maksimtrs.github.io/)
-<br>
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-linkedin.com%2Fin%2Fmaksim--trsv-0F172A?style=for-the-badge)](https://www.linkedin.com/in/maksim-trsv/)
+[<img src="assets/badge-website.svg" alt="Website: maksimtrs.github.io" height="28">](https://maksimtrs.github.io/)<br>
+[<img src="assets/badge-linkedin.svg" alt="LinkedIn: linkedin.com/in/maksim-trsv" height="28">](https://www.linkedin.com/in/maksim-trsv/)
