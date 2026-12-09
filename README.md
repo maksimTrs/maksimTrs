@@ -7,4 +7,4 @@
 ### Contact:
 [![Website](https://img.shields.io/badge/Website-maksimtrs.github.io-0F172A?style=for-the-badge)](https://maksimtrs.github.io/)
 <br>
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-linkedin.com%2Fin%2Fmaksim--trsv-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/maksim-trsv/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-linkedin.com%2Fin%2Fmaksim--trsv-0F172A?style=for-the-badge)](https://www.linkedin.com/in/maksim-trsv/)
